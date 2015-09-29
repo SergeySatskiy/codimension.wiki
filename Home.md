@@ -18,6 +18,10 @@ The finished codimension will include several graphics-based features. Diagrams 
 
 ![](http://satsky.spb.ru/codimension/screenshots/01-commonView.png)
 
+Here is the upcoming release screenshot (with automatically generated control flow diagram feature implemented)
+
+![](http://satsky.spb.ru/codimension/screenshots/00-upcomingCommonView.png)
+
 ##Features
 
 ###Implemented features (major only, no certain order):
